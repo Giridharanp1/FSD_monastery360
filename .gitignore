@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Build output
+.next/
+out/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs and local dev output
+*.log
+dev-*.txt
+dev-out.txt
+dev-output.txt
+dev-run-*.txt
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local/editor/system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.pem
+
+# Local nested repository backup
+.git.backup/
+frontend/.git.backup/
+
+# Accidental generated PowerShell cache
+Microsoft/
